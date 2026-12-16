@@ -3,7 +3,7 @@
 </p>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=00FF88&center=true&vCenter=true&width=640&height=34&lines=Hey%2C%20I'm%20Srabon%20(%40walidsrabon)%3BFull-Stack%20Web%20Developer%20from%20Bangladesh%3BBuilding%20with%20React%2C%20PHP%20%26%20MySQL" alt="Srabon Typing Intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=E11D48&center=true&vCenter=true&width=640&height=34&lines=Hey%2C%20I'm%20Srabon%20(%40walidsrabon)%3BFull-Stack%20Web%20Developer%20from%20Bangladesh%3BBuilding%20with%20React%2C%20PHP%20%26%20MySQL" alt="Srabon Typing Intro" />
 </div>
 
 <table>
@@ -38,11 +38,11 @@
 
 ### GitHub Overview
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=walidsrabon&show_icons=true&theme=dark&hide_border=true&bg_color=0B100E&title_color=00FF88&icon_color=00FF88&text_color=D1FAE5" alt="Srabon's GitHub stats" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=walidsrabon&theme=dark&hide_border=true&background=0B100E&ring=00FF88&fire=00FF88&currStreakLabel=00FF88&currStreakNum=00FF88&sideNums=E6EDF3" alt="Srabon's GitHub streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=walidsrabon&show_icons=true&theme=default&hide_border=false&bg_color=FFFFFF&title_color=E11D48&icon_color=7C3AED&text_color=334155&border_color=E2E8F0" alt="Srabon's GitHub stats" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=walidsrabon&theme=default&hide_border=false&background=FFFFFF&ring=E11D48&fire=F59E0B&currStreakLabel=E11D48&currStreakNum=0F172A&sideNums=0F172A&sideLabels=475569&dates=64748B&stroke=E2E8F0&border=E2E8F0" alt="Srabon's GitHub streak" />
 </div>
 
 ### Contribution Activity
 <div align="center">
-  <img src="https://raw.githubusercontent.com/walidsrabon/walidsrabon/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+  <img src="https://raw.githubusercontent.com/walidsrabon/walidsrabon/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" />
 </div>
