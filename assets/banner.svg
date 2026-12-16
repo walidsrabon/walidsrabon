@@ -1,0 +1,22 @@
+<svg width="840" height="210" viewBox="0 0 840 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(700 42) rotate(135) scale(270)">
+      <stop stop-color="#00FF88" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#00FF88" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(130 190) rotate(35) scale(240)">
+      <stop stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="840" height="210" rx="14" fill="#0B100E"/>
+  <rect width="840" height="210" rx="14" fill="url(#glowA)"/>
+  <rect width="840" height="210" rx="14" fill="url(#glowB)"/>
+  <rect x="0.5" y="0.5" width="839" height="209" rx="13.5" stroke="#30363D"/>
+  <path d="M510 170 C585 98, 675 198, 795 62" stroke="#00FF88" stroke-width="1.6" stroke-opacity="0.5"/>
+  <path d="M530 190 C615 122, 700 208, 815 84" stroke="#10B981" stroke-width="1.2" stroke-opacity="0.35"/>
+  <text x="44" y="48" fill="#00FF88" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2">@walidsrabon</text>
+  <text x="796" y="48" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Bangladesh · 23.8103° N · 90.4125° E</text>
+  <text x="44" y="114" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.5">SRABON</text>
+  <text x="44" y="154" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="15">Designing expressive interfaces &amp; full-stack web architectures.</text>
+</svg>
