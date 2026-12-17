@@ -2,15 +2,15 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img src="./assets/banner-light.svg" alt="Srabon (@walidsrabon) Animated Hero Banner" width="100%" />
+    <img src="./assets/banner-light.svg" alt="Srabon (walidsrabon) Animated Hero Banner" width="100%" />
   </picture>
 </p>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=B5FF3B&center=true&vCenter=true&width=640&height=34&lines=Hey%2C%20I'm%20Walid%20Ahmed%20Srabon%20(%40walidsrabon)%3BSoftware%20Developer%20%C2%B7%20Web%20Developer%20%C2%B7%20Web%20Designer%3BBuilding%20with%20React%2C%20TypeScript%2C%20PHP%20%26%20MySQL" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=3F7D20&center=true&vCenter=true&width=640&height=34&lines=Hey%2C%20I'm%20Walid%20Ahmed%20Srabon%20(%40walidsrabon)%3BSoftware%20Developer%20%C2%B7%20Web%20Developer%20%C2%B7%20Web%20Designer%3BBuilding%20with%20React%2C%20TypeScript%2C%20PHP%20%26%20MySQL" />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=3F7D20&center=true&vCenter=true&width=640&height=34&lines=Hey%2C%20I'm%20Walid%20Ahmed%20Srabon%20(%40walidsrabon)%3BSoftware%20Developer%20%C2%B7%20Web%20Developer%20%C2%B7%20Web%20Designer%3BBuilding%20with%20React%2C%20TypeScript%2C%20PHP%20%26%20MySQL" alt="Srabon Typing Intro" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=B5FF3B&center=true&vCenter=true&width=640&height=34&lines=Hey%2C%20I'm%20Walid%20Ahmed%20Srabon%20(walidsrabon)%3BSoftware%20Developer%20%C2%B7%20Web%20Developer%20%C2%B7%20Web%20Designer%3BBuilding%20with%20React%2C%20TypeScript%2C%20PHP%20%26%20MySQL" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=3F7D20&center=true&vCenter=true&width=640&height=34&lines=Hey%2C%20I'm%20Walid%20Ahmed%20Srabon%20(walidsrabon)%3BSoftware%20Developer%20%C2%B7%20Web%20Developer%20%C2%B7%20Web%20Designer%3BBuilding%20with%20React%2C%20TypeScript%2C%20PHP%20%26%20MySQL" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=3F7D20&center=true&vCenter=true&width=640&height=34&lines=Hey%2C%20I'm%20Walid%20Ahmed%20Srabon%20(walidsrabon)%3BSoftware%20Developer%20%C2%B7%20Web%20Developer%20%C2%B7%20Web%20Designer%3BBuilding%20with%20React%2C%20TypeScript%2C%20PHP%20%26%20MySQL" alt="Srabon Typing Intro" />
   </picture>
 </div>
 
