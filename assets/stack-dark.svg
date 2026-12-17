@@ -1,0 +1,89 @@
+<svg width="840" height="216" viewBox="0 0 840 216" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes chipFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-2.5px); } }
+    @keyframes borderSweep { 0% { transform: translateX(-180px); } 100% { transform: translateX(900px); } }
+    .chip { animation: chipFloat 3.6s ease-in-out infinite; }
+    .sweep { animation: borderSweep 5.2s ease-in-out infinite; }
+  </style>
+  <rect x="0.5" y="0.5" width="839" height="215" rx="12" fill="#111713" stroke="#29342B"/>
+  <clipPath id="stackClip"><rect x="0" y="0" width="840" height="216" rx="12"/></clipPath>
+  <g clip-path="url(#stackClip)">
+    <rect class="sweep" x="0" y="0" width="160" height="2.5" fill="#B5FF3B" fill-opacity="0.75"/>
+  </g>
+  
+    <text x="24" y="56" fill="#B5FF3B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">INTERFACE</text>
+    <g class="chip" style="animation-delay:0.00s">
+      <rect x="132" y="38" width="66" height="28" rx="6" fill="#171E19" stroke="#29342B"/>
+      <circle cx="144" cy="52" r="4" fill="#E34F26"/>
+      <text x="154" y="56" fill="#F4F5EF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">HTML5</text>
+    </g>
+    <g class="chip" style="animation-delay:0.08s">
+      <rect x="206" y="38" width="66" height="28" rx="6" fill="#171E19" stroke="#29342B"/>
+      <circle cx="218" cy="52" r="4" fill="#1572B6"/>
+      <text x="228" y="56" fill="#F4F5EF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">CSS3</text>
+    </g>
+    <g class="chip" style="animation-delay:0.16s">
+      <rect x="280" y="38" width="100" height="28" rx="6" fill="#171E19" stroke="#29342B"/>
+      <circle cx="292" cy="52" r="4" fill="#F7DF1E"/>
+      <text x="302" y="56" fill="#F4F5EF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">JavaScript</text>
+    </g>
+    <g class="chip" style="animation-delay:0.24s">
+      <rect x="388" y="38" width="100" height="28" rx="6" fill="#171E19" stroke="#29342B"/>
+      <circle cx="400" cy="52" r="4" fill="#3178C6"/>
+      <text x="410" y="56" fill="#F4F5EF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">TypeScript</text>
+    </g>
+    <g class="chip" style="animation-delay:0.32s">
+      <rect x="496" y="38" width="66" height="28" rx="6" fill="#171E19" stroke="#29342B"/>
+      <circle cx="508" cy="52" r="4" fill="#0EA5E9"/>
+      <text x="518" y="56" fill="#F4F5EF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">React</text>
+    </g>
+    <g class="chip" style="animation-delay:0.40s">
+      <rect x="570" y="38" width="114.4" height="28" rx="6" fill="#171E19" stroke="#29342B"/>
+      <circle cx="582" cy="52" r="4" fill="#06B6D4"/>
+      <text x="592" y="56" fill="#F4F5EF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">Tailwind CSS</text>
+    </g>
+    <g class="chip" style="animation-delay:0.48s">
+      <rect x="692.4" y="38" width="92.8" height="28" rx="6" fill="#171E19" stroke="#29342B"/>
+      <circle cx="704.4" cy="52" r="4" fill="#7952B3"/>
+      <text x="714.4" y="56" fill="#F4F5EF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">Bootstrap</text>
+    </g>
+  <line x1="20" y1="82" x2="820" y2="82" stroke="#29342B"/>
+    <text x="24" y="112" fill="#B5FF3B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">SYSTEMS</text>
+    <g class="chip" style="animation-delay:0.25s">
+      <rect x="132" y="94" width="66" height="28" rx="6" fill="#171E19" stroke="#29342B"/>
+      <circle cx="144" cy="108" r="4" fill="#777BB4"/>
+      <text x="154" y="112" fill="#F4F5EF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">PHP</text>
+    </g>
+    <g class="chip" style="animation-delay:0.33s">
+      <rect x="206" y="94" width="66" height="28" rx="6" fill="#171E19" stroke="#29342B"/>
+      <circle cx="218" cy="108" r="4" fill="#00758F"/>
+      <text x="228" y="112" fill="#F4F5EF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">MySQL</text>
+    </g>
+    <g class="chip" style="animation-delay:0.41s">
+      <rect x="280" y="94" width="78.4" height="28" rx="6" fill="#171E19" stroke="#29342B"/>
+      <circle cx="292" cy="108" r="4" fill="#339933"/>
+      <text x="302" y="112" fill="#F4F5EF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">Node.js</text>
+    </g>
+  <line x1="20" y1="138" x2="820" y2="138" stroke="#29342B"/>
+    <text x="24" y="168" fill="#B5FF3B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">CRAFT</text>
+    <g class="chip" style="animation-delay:0.50s">
+      <rect x="132" y="150" width="66" height="28" rx="6" fill="#171E19" stroke="#29342B"/>
+      <circle cx="144" cy="164" r="4" fill="#F05032"/>
+      <text x="154" y="168" fill="#F4F5EF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">Git</text>
+    </g>
+    <g class="chip" style="animation-delay:0.58s">
+      <rect x="206" y="150" width="71.2" height="28" rx="6" fill="#171E19" stroke="#29342B"/>
+      <circle cx="218" cy="164" r="4" fill="#1F2937"/>
+      <text x="228" y="168" fill="#F4F5EF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">GitHub</text>
+    </g>
+    <g class="chip" style="animation-delay:0.66s">
+      <rect x="285.2" y="150" width="66" height="28" rx="6" fill="#171E19" stroke="#29342B"/>
+      <circle cx="297.2" cy="164" r="4" fill="#A855F7"/>
+      <text x="307.2" y="168" fill="#F4F5EF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">Figma</text>
+    </g>
+    <g class="chip" style="animation-delay:0.74s">
+      <rect x="359.2" y="150" width="78.4" height="28" rx="6" fill="#171E19" stroke="#29342B"/>
+      <circle cx="371.2" cy="164" r="4" fill="#007ACC"/>
+      <text x="381.2" y="168" fill="#F4F5EF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">VS Code</text>
+    </g>
+</svg>

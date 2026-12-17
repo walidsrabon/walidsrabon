@@ -1,0 +1,50 @@
+<svg width="840" height="224" viewBox="0 0 840 224" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes waveFlow { 0% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -160; } }
+    @keyframes floatNode { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+    @keyframes orbPulse { 0%, 100% { opacity: 0.7; transform: scale(1); } 50% { opacity: 1; transform: scale(1.06); } }
+    @keyframes gridShift { 0% { transform: translate(0, 0); } 100% { transform: translate(44px, 44px); } }
+    @keyframes scanLine { 0% { transform: translateX(-180px); } 100% { transform: translateX(880px); } }
+    @keyframes dotPulse { 0%, 100% { opacity: 1; r: 4; } 50% { opacity: 0.45; r: 5.5; } }
+    .wave { stroke-dasharray: 12 8; animation: waveFlow 6.5s linear infinite; }
+    .waveSlow { stroke-dasharray: 8 10; animation: waveFlow 10s linear infinite reverse; }
+    .nodeA { animation: floatNode 4.2s ease-in-out infinite; }
+    .nodeB { animation: floatNode 5.4s ease-in-out 0.8s infinite; }
+    .orbGlow { transform-origin: 715px 44px; animation: orbPulse 6s ease-in-out infinite; }
+    .gridMove { animation: gridShift 14s linear infinite; }
+    .topScan { animation: scanLine 4.8s ease-in-out infinite; }
+    .liveDot { animation: dotPulse 2s ease-in-out infinite; }
+  </style>
+  <defs>
+    <pattern id="subtleGrid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#B5FF3B" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(715 44) rotate(135) scale(310)">
+      <stop stop-color="#B5FF3B" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#B5FF3B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(560 190) rotate(15) scale(260)">
+      <stop stop-color="#79B928" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#79B928" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="heroClip"><rect width="840" height="224" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#heroClip)">
+    <rect width="840" height="224" fill="#090D0B"/>
+    <rect class="gridMove" x="-44" y="-44" width="928" height="312" fill="url(#subtleGrid)"/>
+    <rect class="orbGlow" width="840" height="224" fill="url(#glowA)"/>
+    <rect width="840" height="224" fill="url(#glowB)"/>
+    <rect class="topScan" x="0" y="0" width="180" height="2.5" fill="#B5FF3B" fill-opacity="0.85"/>
+    <path class="wave" d="M500 176 C585 98, 675 204, 796 60" stroke="#B5FF3B" stroke-width="2.2" stroke-opacity="0.78"/>
+    <path class="waveSlow" d="M525 198 C615 124, 700 214, 816 86" stroke="#79B928" stroke-width="1.5" stroke-opacity="0.54"/>
+    <circle class="nodeA" cx="796" cy="60" r="5" fill="#B5FF3B"/>
+    <circle class="nodeB" cx="816" cy="86" r="3.5" fill="#C4FF4D"/>
+    <circle class="liveDot" cx="48" cy="44" r="4" fill="#B5FF3B"/>
+    <text x="62" y="48" fill="#B5FF3B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="2">@walidsrabon</text>
+    <text x="796" y="48" text-anchor="end" fill="#A1A99E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Bangladesh · 23.8103° N · 90.4125° E</text>
+    <text x="44" y="118" fill="#F4F5EF" font-family="system-ui, -apple-system, sans-serif" font-size="50" font-weight="800" letter-spacing="-0.5">SRABON<tspan fill="#B5FF3B">.</tspan></text>
+    <text x="44" y="156" fill="#D8DFD4" font-family="system-ui, -apple-system, sans-serif" font-size="15">Writing better code, solving bigger problems &amp; crafting purposeful web experiences.</text>
+    <text x="44" y="194" fill="#A1A99E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">SOFTWARE DEV  ×  WEB DEV  ×  UI DESIGN  ×  DIGITAL MARKETING</text>
+  </g>
+  <rect x="0.5" y="0.5" width="839" height="223" rx="13.5" stroke="#29342B"/>
+</svg>

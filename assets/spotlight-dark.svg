@@ -1,0 +1,35 @@
+<svg width="840" height="162" viewBox="0 0 840 162" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes eqA { 0%, 100% { transform: scaleY(0.32); } 50% { transform: scaleY(1); } }
+    @keyframes eqB { 0%, 100% { transform: scaleY(0.95); } 50% { transform: scaleY(0.28); } }
+    @keyframes shimmer { 0% { transform: translateX(-160px); } 100% { transform: translateX(880px); } }
+    .b1 { transform-box: fill-box; transform-origin: bottom; animation: eqA 0.85s ease-in-out infinite; }
+    .b2 { transform-box: fill-box; transform-origin: bottom; animation: eqB 0.72s ease-in-out infinite; }
+    .b3 { transform-box: fill-box; transform-origin: bottom; animation: eqA 1.05s ease-in-out 0.18s infinite; }
+    .b4 { transform-box: fill-box; transform-origin: bottom; animation: eqB 0.92s ease-in-out 0.3s infinite; }
+    .b5 { transform-box: fill-box; transform-origin: bottom; animation: eqA 0.78s ease-in-out 0.1s infinite; }
+    .shim { animation: shimmer 4.2s ease-in-out infinite; }
+  </style>
+  <!-- Featured Repo Card -->
+  <rect x="0.5" y="0.5" width="839" height="100" rx="12" fill="#090D0B" stroke="#29342B"/>
+  <clipPath id="spotClip"><rect x="0" y="0" width="840" height="101" rx="12"/></clipPath>
+  <g clip-path="url(#spotClip)">
+    <rect class="shim" x="0" y="0" width="150" height="101" fill="#B5FF3B" fill-opacity="0.07"/>
+  </g>
+  <text x="24" y="29" fill="#79B928" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">Featured Repository</text>
+  <text x="24" y="54" fill="#B5FF3B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15.5" font-weight="700">walidsrabon/srabonx-portfolio</text>
+  <text x="24" y="78" fill="#A1A99E" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">Personal developer &amp; designer portfolio featuring dark lime-green motion design.</text>
+  <circle cx="725" cy="42" r="4.5" fill="#F1E05A"/>
+  <text x="736" y="46" fill="#D8DFD4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">JavaScript</text>
+  <text x="816" y="70" text-anchor="end" fill="#A1A99E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">14 stars · 3 forks</text>
+
+  <!-- On Repeat 5-Bar Spectrum Strip -->
+  <rect x="0.5" y="114.5" width="839" height="46" rx="10" fill="#111713" stroke="#29342B"/>
+  <rect class="b1" x="24" y="129" width="3" height="16" rx="1.5" fill="#B5FF3B"/>
+  <rect class="b2" x="29.5" y="129" width="3" height="16" rx="1.5" fill="#79B928"/>
+  <rect class="b3" x="35" y="129" width="3" height="16" rx="1.5" fill="#C4FF4D"/>
+  <rect class="b4" x="40.5" y="129" width="3" height="16" rx="1.5" fill="#79B928"/>
+  <rect class="b5" x="46" y="129" width="3" height="16" rx="1.5" fill="#B5FF3B"/>
+  <text x="64" y="142" fill="#A1A99E" font-family="system-ui, -apple-system, sans-serif" font-size="12">On repeat  <tspan fill="#F4F5EF" font-weight="600">Midnight City (Instrumental)</tspan>  —  Coding Session Mix</text>
+  <text x="816" y="142" text-anchor="end" fill="#B5FF3B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">Focus Mode</text>
+</svg>
